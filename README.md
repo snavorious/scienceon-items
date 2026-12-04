@@ -2,7 +2,7 @@
 
 The seeder half of a two-stage ArchiveTeam-style project for
 [scienceon.kisti.re.kr](https://scienceon.kisti.re.kr/) (ScienceON).
-[`scienceon-grab`](https://github.com/kanuvutiq/scienceon-grab)'s
+[`scienceon-grab`](https://github.com/snavorious/scienceon-grab)'s
 `pipeline.py` is stage two: it consumes `article:<cn>` items a tracker
 hands it. This is stage one.
 
